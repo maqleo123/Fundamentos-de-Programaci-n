@@ -5,7 +5,6 @@ import java.time.LocalDateTime;
 public class Main {
 
     static Scanner entrada = new Scanner(System.in);
-
     static ArchivoConsumos archivo = new ArchivoConsumos();
 
     static ArchivoSecciones archivoSecciones = new ArchivoSecciones();
